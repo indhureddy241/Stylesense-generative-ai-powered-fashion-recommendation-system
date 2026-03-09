@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>StyleSense AI</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<h1>👗 StyleSense AI Fashion Recommender</h1>
+
+<form method="POST">
+
+<label>Gender</label>
+<select name="gender">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<label>Occasion</label>
+<input name="occasion" placeholder="Party / Casual / Office">
+
+<label>Weather</label>
+<input name="weather" placeholder="Hot / Cold / Rainy">
+
+<label>Style</label>
+<input name="style" placeholder="Minimal / Streetwear / Elegant">
+
+<button type="submit">Get Outfit</button>
+
+</form>
+
+<h2>Recommendation</h2>
+
+<p>{{recommendation}}</p>
+
+</body>
+</html>
